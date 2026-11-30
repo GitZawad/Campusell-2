@@ -1,4 +1,4 @@
-# Campus Mart
+# Campusell
 
 A full-stack e-commerce marketplace platform designed for campus communities, allowing students to buy, sell, and auction items locally.
 
@@ -104,4 +104,5 @@ MyApp/
 ---
 
 ## 📧 Contact
-Developed by **Saharsh**.
+Developed by Kazi Zawad Uddin, MD Zaenus Salekin, Maharaf Ibney Mosharof, Gazi Sabbir Ahammad
+©GitZawad
