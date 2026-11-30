@@ -1,4 +1,4 @@
-# Deployment Guide for MyApp
+# Deployment Guide for Campusell
 
 Follow these steps to deploy your Backend, Frontend, and Admin panel.
 
